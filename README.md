@@ -1,3 +1,7 @@
+Team name        : DualCore
+Member names      :MNF.Hamasath , N.Dharsha
+GitHub usernames  : HamasathNuhuman,  Dharsha Namasivayam
+
 # CareFlow — Reducing Hospital Waiting Times
 
 **Track:** `04 · PS-05 · HEALTHCARE`  
